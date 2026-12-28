@@ -1,7 +1,7 @@
 ### Hi, I'm Rushabh 👋
 
 Senior Software Engineer with **10+ years** of experience building cloud-native platforms,
-distributed systems, and full-stack applications. Currently a **Senior Software Engineer II at PowerSchool**, Bangalore.
+distributed systems, and full-stack applications. Currently a **Lead Software Engineer at JPMorgan Chase**, Bangalore.
 
 **What I work on**
 - ⚡ Event-driven, serverless platforms on AWS — including a pipeline processing **60M+ events/day**
